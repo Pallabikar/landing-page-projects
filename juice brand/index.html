@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FRUITA™ | Premium Juices</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="logo">FRUITA</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#flavors">Flavors</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <button id="audioBtn">🎧</button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <video autoplay muted loop playsinline>
+    <source src="videos/Mango juice.mp4" type="video/mp4">
+  </video>
+
+  <div class="hero-text">
+    <h1>REAL FRUIT.<br>NO SHORTCUTS.</h1>
+    <p>Cold-Pressed | No Sugar | Pure Taste</p>
+  </div>
+</section>
+
+<!-- FLAVORS -->
+<section id="flavors" class="flavor-sections">
+
+  <div class="flavor mango">
+    <video autoplay muted loop playsinline>
+      <source src="videos/Mango juice.mp4" type="video/mp4">
+    </video>
+    <div class="flavor-text">
+      <h2>Mango</h2>
+      <p>Golden. Thick. Summer in a sip.</p>
+    </div>
+  </div>
+
+  <div class="flavor pomegranate">
+    <video autoplay muted loop playsinline>
+      <source src="videos/pomogrante.mp4" type="video/mp4">
+    </video>
+    <div class="flavor-text">
+      <h2>Pomegranate</h2>
+      <p>Bold antioxidants. Ruby energy.</p>
+    </div>
+  </div>
+
+  <div class="flavor chocolate">
+    <video autoplay muted loop playsinline>
+      <source src="videos/Chocolate.mp4" type="video/mp4">
+    </video>
+    <div class="flavor-text">
+      <h2>Chocolate</h2>
+      <p>Indulgence without guilt.</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- IMAGE STRIP -->
+<section class="image-strip">
+  <img src="images/image1.jpg">
+  <img src="images/image2.jpg">
+  <img src="images/image3.jpg">
+  <img src="images/image4.jpg">
+  <img src="images/image5.jpg">
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="gallery">
+  <h2>Inside The Brand</h2>
+  <div class="grid">
+    <img src="images/image6.jpg">
+    <img src="images/image7.jpg">
+    <img src="images/image8.jpg">
+    <img src="images/image9.jpg">
+    <img src="images/image10.jpg">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <h2>Why FRUITA?</h2>
+  <p>
+    We don’t manufacture juice.<br>
+    We extract flavor with discipline.
+    Every bottle is crafted for people
+    who respect ingredients.
+  </p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2>Let’s Talk</h2>
+  <form>
+    <input type="text" placeholder="Name" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<audio id="ambientAudio" src="audio/ambient.mp3" loop></audio>
+<script src="script.js"></script>
+</body>
+</html>

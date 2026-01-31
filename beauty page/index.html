@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LUXE BEAUTY</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- Floating Glass Navigation -->
+<nav class="glass-nav">
+  <span class="brand">LUXE</span>
+  <div class="nav-links">
+    <a data-target="home">Home</a>
+    <a data-target="about">About</a>
+    <a data-target="contact">Contact</a>
+  </div>
+</nav>
+
+<!-- Liquid Cursor -->
+<div class="liquid-cursor"></div>
+
+<!-- Ambient Sound -->
+<audio id="ambientSound" loop>
+  <source src="audio/ambient.mp3" type="audio/mp3">
+</audio>
+
+<!-- Scroll Container -->
+<div class="scroll-container" id="home">
+
+  <!-- HOME -->
+  <section class="panel">
+    <video src="videos/beauty1.mp4" autoplay muted loop playsinline></video>
+    <div class="hero-text">
+      <h1>Beauty, Curated.</h1>
+      <p>Luxury skincare inspired by science, nature & elegance.</p>
+      <button id="soundToggle">Ambient Sound</button>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="panel glass-panel" id="about">
+    <video src="videos/beauty2.mp4" autoplay muted loop playsinline></video>
+
+    <div class="glass-content">
+      <h2>About LUXE</h2>
+      <p>
+        Inspired by global beauty rituals and dermatological science,  
+        LUXE creates clean, high-performance formulations for modern skin.
+      </p>
+
+      <div class="about-grid">
+        <div>
+          <h4>🌿 Clean Beauty</h4>
+          <p>No parabens. No sulfates. Cruelty-free.</p>
+        </div>
+        <div>
+          <h4>🧬 Science-Backed</h4>
+          <p>Dermatologist tested. Proven results.</p>
+        </div>
+        <div>
+          <h4>✨ Nykaa-Loved</h4>
+          <p>Top-rated by beauty creators & customers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="panel glass-panel" id="contact">
+    <video src="videos/beauty4.mp4" autoplay muted loop playsinline></video>
+
+    <div class="glass-content center">
+      <h2>Contact Us</h2>
+      <p>We’d love to hear from you</p>
+
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <textarea placeholder="Message"></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+</div>
+
+</body>
+</html>
